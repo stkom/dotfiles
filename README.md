@@ -3,7 +3,8 @@ Some of my configuration files used by several machines.
 Powered by https://github.com/twpayne/chezmoi.
 
 ## Requirements
-git, zsh, neovim, fzf and starship. Optional: fd, fastfetch.
+git, zsh, neovim, fzf, starship and gh. Optional: fd, fastfetch.
+The gh extensions listed in `run_onchange_10-gh-extensions.sh` are installed on `chezmoi apply`.
 Missing programs are reported as warnings on the first `chezmoi apply`.
 
 ## Initializing on new machine

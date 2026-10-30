@@ -2,7 +2,7 @@
 #!/usr/bin/env bash
 # Warn about programs the dotfiles expect but that are not installed
 
-for bin in git zsh {{ .editor }} fzf starship; do
+for bin in git zsh {{ .editor }} fzf starship gh; do
   if ! command -v "$bin" &> /dev/null; then
     echo "warning: $bin is not installed" >&2
   fi

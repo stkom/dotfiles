@@ -1,6 +1,7 @@
 {{- /* vim: set ft=toml: */ -}}
 
 {{- $editor := "nvim" -}}
+{{- $email := promptStringOnce . "email" "Git email" "komp.stephan@gmail.com" -}}
 {{- $enable_fzf := true -}}
 {{- $enable_nvm := false -}}
 {{- $fzfdir := "/usr/share/fzf" -}}
@@ -15,6 +16,7 @@ sourceDir = {{ .chezmoi.sourceDir | quote }}
 
 [data]
 editor = "{{ $editor }}"
+email = {{ $email | quote }}
 enable_fzf = {{ $enable_fzf }}
 enable_nvm = {{ $enable_nvm }}
 fzfdir = "{{ $fzfdir }}"

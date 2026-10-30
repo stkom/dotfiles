@@ -11,6 +11,10 @@ export EDITOR={{ .editor }}
 export VISUAL={{ .editor }}
 export PAGER=less
 
+# Claude Code snapshots this profile; aliases there break commands such as `e() { ...; }`.
+# Keep the aliases last so this return skips nothing else.
+[ -n "$CLAUDECODE" ] && return
+
 alias e='$EDITOR'
 alias se=sudoedit
 alias ls='ls --color=auto'
